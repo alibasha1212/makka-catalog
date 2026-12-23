@@ -1,40 +1,48 @@
 {
-  "title": "كتالوج مكة",
-  "subtitle": "مكة لخدمات الدش",
-  "whatsapp": "201112774817",
-  "updated": "2026-12-22",
-  "apps": [
-    {
-      "name": "MAKKA IPTV للشاشة",
-      "desc": "تطبيق المشاهدة على شاشة سامسونج الذكية — قنوات وأفلام ومسلسلات وقسم للقرآن.",
-      "version": "4.0.0",
-      "type": "wgt",
-      "size": "345 KB",
-      "url": "https://github.com/alibasha1212/moka1212/releases/download/v4.0.0/MakkaIPTV_Samsung_Tizen.wgt"
-    },
-    {
-      "name": "Makka IPTV Pro للشاشة",
-      "desc": "النسخة الاحترافية على شاشة سامسونج، أحدث إصدار.",
-      "version": "1.0.0",
-      "type": "wgt",
-      "size": "528 KB",
-      "url": "https://github.com/alibasha1212/makka-iptv-pro-tizen/releases/download/v1.0.0/MakkaIPTVPro_Samsung_Tizen.wgt"
-    },
-    {
-      "name": "MAKKA IPTV للتليفون",
-      "desc": "نفس التطبيق على تليفون الأندرويد.",
-      "version": "1.0.2",
-      "type": "apk",
-      "size": "3.0 MB",
-      "url": "https://github.com/alibasha1212/makka-iptv-new1/releases/download/v1.0.2/Makka-IPTV.apk"
-    },
-    {
-      "name": "Makka VIP",
-      "desc": "مولّد ملفات تطبيقات الشاشة (WGT و IPK) من التليفون.",
-      "version": "2.1.0",
-      "type": "apk",
-      "size": "133 KB",
-      "url": "https://github.com/alibasha1212/makka-vip/releases/download/v2.1.0/MakkaVIP-full.apk"
-    }
-  ]
+ "title": "كتالوج مكة",
+ "subtitle": "مكة لخدمات الدش",
+ "whatsapp": "201112774817",
+ "updated": "2026-12-23",
+ "apps": [
+  {
+   "name": "MAKKA IPTV للشاشة",
+   "desc": "تطبيق المشاهدة على شاشة سامسونج الذكية — قنوات وأفلام ومسلسلات وقسم للقرآن.",
+   "version": "4.0.0",
+   "type": "wgt",
+   "size": "345 KB",
+   "url": "https://github.com/alibasha1212/moka1212/releases/download/v4.0.0/MakkaIPTV_Samsung_Tizen.wgt"
+  },
+  {
+   "name": "Makka IPTV Pro للشاشة",
+   "desc": "النسخة الاحترافية على شاشة سامسونج، أحدث إصدار.",
+   "version": "1.0.0",
+   "type": "wgt",
+   "size": "528 KB",
+   "url": "https://github.com/alibasha1212/makka-iptv-pro-tizen/releases/download/v1.0.0/MakkaIPTVPro_Samsung_Tizen.wgt"
+  },
+  {
+   "name": "NOVA V2 IPTV للشاشة",
+   "desc": "نسخة تانية على شاشة سامسونج بواجهة جديدة، بتشتغل بالاشتراك أو بملف M3U.",
+   "version": "1.0.0",
+   "type": "wgt",
+   "size": "240 KB",
+   "url": "https://github.com/alibasha1212/nova-v2-iptv-tizen/releases/download/v1.0.0/NovaV2IPTV_Samsung_Tizen.wgt"
+  },
+  {
+   "name": "MAKKA IPTV للتليفون",
+   "desc": "نفس التطبيق على تليفون الأندرويد.",
+   "version": "1.0.2",
+   "type": "apk",
+   "size": "3.0 MB",
+   "url": "https://github.com/alibasha1212/makka-iptv-new1/releases/download/v1.0.2/Makka-IPTV.apk"
+  },
+  {
+   "name": "Makka VIP",
+   "desc": "مولّد ملفات تطبيقات الشاشة (WGT و IPK) من التليفون.",
+   "version": "2.1.0",
+   "type": "apk",
+   "size": "133 KB",
+   "url": "https://github.com/alibasha1212/makka-vip/releases/download/v2.1.0/MakkaVIP-full.apk"
+  }
+ ]
 }
